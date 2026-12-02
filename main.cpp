@@ -1,26 +1,10 @@
 #include <string>
 #include <vector>
 
-void digit_product() {
-    int n = 2345;
-    int product = 1;
-    while (n > 0) {
-        product *= (n % 10);
-        n /= 10;
-    }
-    (void)product;
-}
-
 void half_value() {
     int x = 85;
     int half = x / 2;
     (void)half;
-}
-
-void double_value() {
-    int x = 21;
-    int doubled = x * 2;
-    (void)doubled;
 }
 
 void sum_evens() {
@@ -31,15 +15,15 @@ void sum_evens() {
 }
 
 extern "C" int gentle_beacon();
-extern "C" void noble_marble();
-extern "C" void cobalt_bridge();
+extern "C" void cobalt_grove();
+extern "C" void still_fjord();
+extern "C" void brisk_ripple();
 
 int main() {
-    digit_product();
     half_value();
-    double_value();
     sum_evens();
-    noble_marble();
-    cobalt_bridge();
+    cobalt_grove();
+    still_fjord();
+    brisk_ripple();
     return gentle_beacon();
 }
