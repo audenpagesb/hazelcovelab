@@ -30,20 +30,35 @@ void double_value() {
     (void)doubled;
 }
 
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
+void reverse_digits() {
+    int n = 12345;
+    int reversed = 0;
+    while (n > 0) {
+        reversed = reversed * 10 + (n % 10);
+        n /= 10;
+    }
+    (void)reversed;
+}
+
 extern "C" int gentle_beacon();
-extern "C" void prime_prism();
-extern "C" void eager_harbor();
-extern "C" void sable_grove();
-extern "C" void mellow_signal();
+extern "C" void quiet_hollow();
+extern "C" void misty_canyon();
 
 int main() {
     half_value();
     sum_evens();
     digit_product();
     double_value();
-    prime_prism();
-    eager_harbor();
-    sable_grove();
-    mellow_signal();
+    balanced_sum();
+    reverse_digits();
+    quiet_hollow();
+    misty_canyon();
     return gentle_beacon();
 }
