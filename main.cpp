@@ -14,16 +14,36 @@ void sum_evens() {
     (void)acc;
 }
 
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
+void double_value() {
+    int x = 21;
+    int doubled = x * 2;
+    (void)doubled;
+}
+
 extern "C" int gentle_beacon();
-extern "C" void cobalt_grove();
-extern "C" void still_fjord();
-extern "C" void brisk_ripple();
+extern "C" void prime_prism();
+extern "C" void eager_harbor();
+extern "C" void sable_grove();
+extern "C" void mellow_signal();
 
 int main() {
     half_value();
     sum_evens();
-    cobalt_grove();
-    still_fjord();
-    brisk_ripple();
+    digit_product();
+    double_value();
+    prime_prism();
+    eager_harbor();
+    sable_grove();
+    mellow_signal();
     return gentle_beacon();
 }
