@@ -47,9 +47,25 @@ void reverse_digits() {
     (void)reversed;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
 extern "C" int gentle_beacon();
-extern "C" void quiet_hollow();
-extern "C" void misty_canyon();
+extern "C" void frost_bridge();
+extern "C" void radiant_delta();
+extern "C" void prime_compass();
+extern "C" void cobalt_maple();
 
 int main() {
     half_value();
@@ -58,7 +74,11 @@ int main() {
     double_value();
     balanced_sum();
     reverse_digits();
-    quiet_hollow();
-    misty_canyon();
+    binomial_small();
+    arithmetic_sum();
+    frost_bridge();
+    radiant_delta();
+    prime_compass();
+    cobalt_maple();
     return gentle_beacon();
 }
